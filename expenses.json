@@ -1,0 +1,32 @@
+[
+    {
+        "date": "2025-11-01",
+        "category": "Food",
+        "description": "Bread and Beans",
+        "amount": 1500.0
+    },
+    {
+        "date": "2025-11-01",
+        "category": "Miscellaneou",
+        "description": "Detergent",
+        "amount": 250.0
+    },
+    {
+        "date": "2025-01-12",
+        "category": "Food",
+        "description": "Snacks",
+        "amount": 300.0
+    },
+    {
+        "date": "2025-10-12",
+        "category": "Furniture",
+        "description": "BEdframe",
+        "amount": 125000.0
+    },
+    {
+        "date": "2025-12-30",
+        "category": "Utensil",
+        "description": "Big spoon",
+        "amount": 200.0
+    }
+]
